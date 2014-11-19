@@ -1,4 +1,4 @@
-Hooks are used to launch events on specific actions.
+Laravel's Events are used to implement Hooks are used to launch events on specific cms actions.
 ## Registering event
 You can register events by adding an event listener:
 

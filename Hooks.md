@@ -6,6 +6,21 @@ You can register events by adding an event listener:
         //do stuff in here - $object will depend on what object you are handling.
     });
 
+## Where to register event
+You can add in an event listener wherever make most sense.. typically it'll be in the service provider constructor.. 
+
+    class ReportsServiceProvider extends ServiceProvider {
+
+	public function __construct($app) {
+            parent::__construct($app);
+
+            //TODO: REGISTER HOOKS FOR VARIIOS ACTIONS
+            /*\Event::listen('dostuff', function($user){
+		    dd($user);
+	    });*/
+        }
+        //other service provider junk in here
+   
 ## List of possible hooks
 * content.update
 * content.updated

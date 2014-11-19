@@ -22,9 +22,9 @@ You can add in an event listener wherever make most sense.. typically it'll be i
         //other service provider junk in here
    
 ## List of possible hooks
-* content.update
-* content.updated
-* content.create
-* content.created
-* content.edit
-* content.edited
+* content.update - run once before content update
+* content.updated - run once after content update
+* content.create - run once before content create
+* content.created - run once after content create
+* content.edit - run once before content create or update
+* content.edited - run once after content create or update

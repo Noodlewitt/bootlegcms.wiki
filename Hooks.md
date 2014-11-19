@@ -7,17 +7,17 @@ You can register events by adding an event listener:
     });
 
 ## Where to register event
-You can add in an event listener wherever make most sense.. typically it'll be in the service provider constructor.. 
+You can add in an event listener wherever make most sense.. typically it'll be in the service provider constructor. Something like this:
 
-    class ReportsServiceProvider extends ServiceProvider {
+    class MyThemeServiceProvider extends ServiceProvider {
 
 	public function __construct($app) {
             parent::__construct($app);
 
             //TODO: REGISTER HOOKS FOR VARIIOS ACTIONS
-            /*\Event::listen('content.update', function($user){
+            \Event::listen('content.update', function($user){
 		    dd($user);
-	    });*/
+	    });
         }
         //other service provider junk in here
    

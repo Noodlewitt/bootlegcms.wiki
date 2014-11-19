@@ -15,7 +15,7 @@ You can add in an event listener wherever make most sense.. typically it'll be i
             parent::__construct($app);
 
             //TODO: REGISTER HOOKS FOR VARIIOS ACTIONS
-            /*\Event::listen('dostuff', function($user){
+            /*\Event::listen('content.update', function($user){
 		    dd($user);
 	    });*/
         }

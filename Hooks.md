@@ -4,3 +4,5 @@ Hooks are used to launch events on specific actions.
 * content.updated
 * content.create
 * content.created
+* content.edit
+* content.edited

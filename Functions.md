@@ -11,5 +11,6 @@ You can register various bits and pieces using laravel's events system (similar 
 
 
 ## Available Functions
-* menu.links - registers a main menu link. Parse in an array containing: activePattern, icon, title, location
+* menu.links - registers a main menu link (on left hand side). Parse in an array containing: activePattern, icon, title, location
+* nav.links - registers nav bar link (up the top). This can be expanded on to include dropdowns latrer on.
 * dashboard.item - registers a dashboard item

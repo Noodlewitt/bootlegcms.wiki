@@ -45,3 +45,6 @@ Textarea boxes
         "tooltip": "",
         "count": 1
     }
+
+### table
+will be tabulated data for multiple fields

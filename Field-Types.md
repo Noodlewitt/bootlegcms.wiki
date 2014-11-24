@@ -46,5 +46,10 @@ Textarea boxes
         "count": 1
     }
 
+###tinymce
+
+This shows a tinymce editor so they can add in links, images etc as content. It's based off the tinymce plugin. Advanced options will eventually be in here too.
+
+
 ### table
 will be tabulated data for multiple fields

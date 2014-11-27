@@ -36,16 +36,18 @@ Textarea boxes
 
 
 ### dropdown (todo)
+Values and labels for the options can be customised by adding values like this:
 
     {
-        "validation": {
-          "mimes":"gif,jpeg,bmp,png",
-          "size":"5120"
+        "values": {
+          "": "Please Select",
+          "customise": "You need to cusomise the values from field_parameters"
         },
-        "tooltip": "",
-        "count": 1
+        "max_number":1,
+        "tooltip": ""
     }
 
+TODO: we might need a way of populating the dropdown values from db values?
 ###datepicker
 uses plugin here: http://eternicode.github.io/bootstrap-datepicker/ - as such, options can go into the options object like this..
 

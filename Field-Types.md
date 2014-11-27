@@ -46,6 +46,18 @@ Textarea boxes
         "count": 1
     }
 
+###datepicker
+uses plugin here: http://eternicode.github.io/bootstrap-datepicker/ - as such, options can go into the options object like this..
+
+    {
+        "options":{
+            "data-date-format": "dd/mm/yyyy",
+            "data-date-today-button": "true"
+        },
+        "max_number":1,
+        "tooltip": ""
+    }
+
 ###tinymce
 
 This shows a tinymce editor so they can add in links, images etc as content. It's based off the tinymce plugin. Advanced options will eventually be in here too.

@@ -64,6 +64,9 @@ uses plugin here: http://eternicode.github.io/bootstrap-datepicker/ - as such, o
 
 This shows a tinymce editor so they can add in links, images etc as content. It's based off the tinymce plugin. Advanced options will eventually be in here too.
 
+###colour
+
+A colour picker that sets a hex colour value into the cms.
 
 ### table
 will be tabulated data for multiple fields

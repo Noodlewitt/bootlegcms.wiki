@@ -28,5 +28,7 @@ You can add in an event listener wherever make most sense.. typically it'll be i
 * content.created - run once after content create
 * content.edit - run once before content create or update
 * content.edited - run once after content create or update
+* routes.before - run before standard cms routing
+* routes.after - run after standard cms routing
 
 ..more to come soon

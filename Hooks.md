@@ -30,6 +30,10 @@ You can add in an event listener wherever make most sense.. typically it'll be i
 * content.edited - run once after content create or update
 * routes.before - run before standard cms routing
 * routes.after - run after standard cms routing
+
 * blog.post.types - content types for blog posts
+* blog.post.finish_update
+* blog.post.before_delete
+* search.reindex
 
 ..more to come soon

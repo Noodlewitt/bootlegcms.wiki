@@ -36,4 +36,12 @@ You can add in an event listener wherever make most sense.. typically it'll be i
 * blog.post.before_delete
 * search.reindex
 
+
+..some html ones
+* html.header.start
+* html.header.end
+* html.body.start
+* html.body.end
+
+
 ..more to come soon

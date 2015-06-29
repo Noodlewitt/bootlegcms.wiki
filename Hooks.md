@@ -33,6 +33,8 @@ You can add in an event listener wherever make most sense.. typically it'll be i
 * routes.before - run before standard cms routing
 * routes.after - run after standard cms routing
 
+* menu.links - links in main cms menu
+
 * blog.post.types - content types for blog posts
 * blog.post.finish_update
 * blog.post.before_delete
@@ -40,8 +42,10 @@ You can add in an event listener wherever make most sense.. typically it'll be i
 
 
 ..some html ones
-* html.header.start
-* html.header.end
+* html.master.header.start
+* html.master.header.end
+* html.bare.header.start
+* html.bare.header.start
 * html.body.start
 * html.body.end
 

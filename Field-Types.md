@@ -34,20 +34,36 @@ for printing static fields
 ### textarea
 Textarea boxes
 
+### tags
+    {
+        "values": {
+          "tag1": "Some default tags in here",
+          "tag2": "some other default tag"
+        },
+        "max_number":1,
+        "tooltip": "",
+        "multiple": true,
+        "delimeter":',',
+        "search":true,
+        "maxTags":99,
+        "placeholder":"Some placeholder"
+    }
 
-### dropdown (todo)
-Values and labels for the options can be customised by adding values like this:
-
+### dropdown
     {
         "values": {
           "": "Please Select",
           "customise": "You need to cusomise the values from field_parameters"
         },
         "max_number":1,
-        "tooltip": ""
+        "tooltip": "",
+        "multiple": true,
+        "search":true,
+        "delimeter":',',
+        "maxTags":99,
+        "placeholder":"Some placeholder"
     }
 
-TODO: we might need a way of populating the dropdown values from db values?
 ###datepicker
 uses plugin here: http://eternicode.github.io/bootstrap-datepicker/ - as such, options can go into the options object like this..
 

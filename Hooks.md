@@ -30,6 +30,9 @@ You can add in an event listener wherever make most sense.. typically it'll be i
 * content.edited - run once after content create or update
 * upload.complete - run after each file upload.
 
+*content.[input_type].draw - (content, setting) - run on draw of content input type.
+
+
 * routes.before - run before standard cms routing
 * routes.after - run after standard cms routing
 
@@ -48,6 +51,5 @@ You can add in an event listener wherever make most sense.. typically it'll be i
 * html.bare.header.start
 * html.body.start
 * html.body.end
-
 
 ..more to come soon
